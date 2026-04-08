@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header>
+    <h1>LangSmith</h1>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#intro">Introduction</a></li>
+      <li><a href="#definition">Définition</a></li>
+      <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+      <li><a href="#technologies">Technologies</a></li>
+      <li><a href="#role">Rôle & Importance</a></li>
+      <li><a href="#avantages">Avantages</a></li>
+      <li><a href="#inconvenients">Inconvénients</a></li>
+      <li><a href="#limites">Limites</a></li>
+      <li><a href="#conclusion">Conclusion</a></li>
+    </ul>
+  </nav>
+
+  <!-- INTRODUCTION -->
+  <section id="intro">
+    <div class="section-tag">01</div>
+    <h2>Introduction</h2>
+    <p>
+      L'essor des grands modèles de langage (LLM) et des agents IA transforme en profondeur les pratiques de développement logiciel. Les équipes qui construisent des applications basées sur des LLM font face à un défi majeur : comment s'assurer que leurs systèmes fonctionnent de manière fiable, efficace et prévisible en production ?
+    </p>
+    <p>
+      <strong>LangSmith</strong> répond à cette problématique en proposant une plateforme complète de <em>LLMOps</em> — un ensemble d'outils pensés pour observer, déboguer, évaluer et améliorer continuellement les applications propulsées par des LLM. Développée par <strong>LangChain</strong>, cette solution s'est imposée comme une référence incontournable dans l'écosystème de l'intelligence artificielle générative en 2025-2026.
+    </p>
+    <div class="highlight-box">
+       En mars 2026, LangSmith a franchi un cap majeur avec le lancement de <strong>LangSmith Fleet</strong> et une intégration stratégique avec <strong>NVIDIA</strong>, consolidant sa position de leader sur le marché des plateformes d'observabilité IA.
+    </div>
+  </section>
+
+  <!-- DÉFINITION -->
+  <section id="definition">
+    <div class="section-tag">02</div>
+    <h2>Définition</h2>
+    <p>
+      <strong>LangSmith</strong> est une plateforme DevOps spécialisée dans le cycle de vie des applications à base de modèles de langage (LLM). Elle offre des capacités de <em>traçage</em>, de <em>monitoring</em>, d'<em>évaluation</em> et de <em>débogage</em> pour les pipelines IA, qu'ils soient construits avec LangChain, LangGraph, ou tout autre framework.
+    </p>
+    <p>
+      Contrairement aux outils d'observabilité traditionnels qui surveillent des microservices ou des bases de données, LangSmith est conçu spécifiquement pour capturer la complexité des interactions entre un utilisateur, un modèle de langage, des outils externes et des agents autonomes. Elle permet aux développeurs de voir exactement ce qui se passe à l'intérieur d'un pipeline IA, étape par étape, en temps réel ou en différé.
+    </p>
+    <div class="definition-grid">
+      <div class="def-card">
+        <div class="def-icon"></div>
+        <h3>Observabilité</h3>
+        <p>Visibilité complète sur le comportement des agents et des chaînes LLM en production.</p>
+      </div>
+      <div class="def-card">
+        <div class="def-icon"></div>
+        <h3>Évaluation</h3>
+        <p>Cadre d'évaluation automatisé et humain pour mesurer la qualité des sorties.</p>
+      </div>
+      <div class="def-card">
+        <div class="def-icon"></div>
+        <h3>Débogage</h3>
+        <p>Inspection granulaire des traces pour identifier et corriger les dysfonctionnements.</p>
+      </div>
+      <div class="def-card">
+        <div class="def-icon"></div>
+        <h3>Optimisation</h3>
+        <p>Amélioration continue des prompts, modèles et flux d'agents via des expériences.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FONCTIONNALITÉS -->
+  <section id="fonctionnalites">
+    <div class="section-tag">03</div>
+    <h2>Fonctionnalités Principales</h2>
+    <ul class="feature-list">
+      <li>
+        <span class="feat-icon"></span>
+        <div>
+          <strong>Traçage & Observabilité</strong> — Capture automatique de chaque appel LLM, outil, et étape d'agent. Visualisation des traces en arborescence pour comprendre le flux d'exécution complet, avec suivi de la latence, du coût et des erreurs.
+        </div>
+      </li>
+      <li>
+        <span class="feat-icon"></span>
+        <div>
+          <strong>LangSmith Fleet (ex-Agent Builder)</strong> — Interface no-code pour créer, déployer et gérer des flottes d'agents IA. Inclut la gestion des identités d'agents, les permissions RBAC/ABAC, le partage inter-équipes et les compétences (Skills).
+        </div>
+      </li>
+      <li>
+        <span class="feat-icon"></span>
+        <div>
+          <strong>Évaluation & Expérimentation</strong> — Système de datasets pour tester des variantes de prompts ou de modèles. Comparaison côte-à-côte d'expériences avec une baseline épinglable. Évaluateurs LLM-as-judge, heuristiques, et humains via des queues d'annotation.
+        </div>
+      </li>
+      <li>
+        <span class="feat-icon"></span>
+        <div>
+          <strong>Suivi unifié des coûts</strong> — Vue consolidée des dépenses sur l'ensemble du workflow agent, pas seulement les appels LLM. Soumission de métadonnées de coût personnalisées pour chaque exécution.
+        </div>
+      </li>
+      <li>
+        <span class="feat-icon"></span>
+        <div>
+          <strong>Insights Agent</strong> — Agent IA qui analyse automatiquement vos traces pour détecter des patterns d'usage, comportements courants et modes de défaillance. Planification sur cron ou calendrier récurrent.
+        </div>
+      </li>
+      <li>
+        <span class="feat-icon"></span>
+        <div>
+          <strong>Gouvernance Enterprise</strong> — Attribute-Based Access Control (ABAC), Audit Logs tamper-resistant, contrôle granulaire des accès aux projets, datasets et prompts via API.
+        </div>
+      </li>
+      <li>
+        <span class="feat-icon"></span>
+        <div>
+          <strong>LangSmith Fetch (CLI)</strong> — Outil en ligne de commande permettant d'accéder aux traces LangSmith directement depuis le terminal ou un IDE, sans passer par l'interface web.
+        </div>
+      </li>
+      <li>
+        <span class="feat-icon"></span>
+        <div>
+          <strong>Annotation Pairwise</strong> — Comparaison structurée de deux sorties d'agents côte-à-côte pour évaluer des tâches subjectives rapidement et de façon reproductible.
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- TECHNOLOGIES -->
+  <section id="technologies">
+    <div class="section-tag">04</div>
+    <h2>Technologies Utilisées</h2>
+    <ul class="tech-list">
+      <li>
+        <span class="tech-badge python">Python / TypeScript / Go / Java</span>
+        SDKs officiels multi-langages. La version Python (v0.7.26, avril 2026) supporte <code>claude-agent-sdk</code>, <code>google-adk</code>, <code>openai-agents</code> et bien d'autres.
+      </li>
+      <li>
+        <span class="tech-badge otel">OpenTelemetry (OTel)</span>
+        Standard ouvert d'observabilité. LangSmith peut ingérer des données OTel depuis des pipelines existants ou exporter ses traces vers des outils tiers (Datadog, etc.).
+      </li>
+      <li>
+        <span class="tech-badge langgraph">LangGraph v1.1</span>
+        Framework d'orchestration d'agents à état (stateful). Intégration native avec streaming typé, invocation typée et coercition Pydantic/dataclass.
+      </li>
+      <li>
+        <span class="tech-badge cloud">Cloud & Infrastructure</span>
+        GCP (us-central-1 ou europe-west4), AWS Marketplace. Options BYOC et auto-hébergement sur Kubernetes (AWS, GCP, Azure).
+      </li>
+      <li>
+        <span class="tech-badge rust">Rust (uuid7)</span>
+        Implémentation Rust haute performance pour la génération d'identifiants uuid7, améliorant les performances de traçage à grande échelle.
+      </li>
+      <li>
+        <span class="tech-badge nvidia">NVIDIA (mars 2026)</span>
+        Nouveau partenariat stratégique pour renforcer les capacités de calcul haute performance dans l'écosystème LangChain/LangSmith.
+      </li>
+      <li>
+        <span class="tech-badge llm">Multi-LLM</span>
+        Compatibilité avec OpenAI, Anthropic (Claude), Mistral, Google Gemini, Llama et tout modèle open-source via des interfaces standardisées.
+      </li>
+    </ul>
+  </section>
+
+  <!-- RÔLE & IMPORTANCE -->
+  <section id="role">
+    <div class="section-tag">05</div>
+    <h2>Rôle & Importance</h2>
+    <p>
+      LangSmith joue un rôle structurant dans le cycle de vie des applications IA modernes. À mesure que les agents IA deviennent plus autonomes et complexes, la visibilité sur leur comportement en production n'est plus optionnelle — elle devient critique.
+    </p>
+
+    <h3>Tour de contrôle des équipes IA</h3>
+    <p>
+      LangSmith se positionne comme la <strong>tour de contrôle</strong> des équipes IA : elle centralise l'observation des comportements, la détection d'anomalies, la mesure de la qualité et l'amélioration continue des systèmes. Sans elle, les développeurs naviguent "à l'aveugle" dans des pipelines IA dont la complexité croît exponentiellement.
+    </p>
+
+    <h3>Importance stratégique</h3>
+    <p>
+      Dans un contexte où les entreprises déploient de plus en plus d'agents IA en production, LangSmith apporte une réponse concrète aux enjeux de <strong>fiabilité</strong>, de <strong>conformité</strong> et de <strong>maîtrise des coûts</strong>. Elle permet de transformer les traces de production en données d'entraînement et d'évaluation, créant ainsi une boucle d'amélioration continue unique dans l'industrie.
+    </p>
+
+    <h3>Un standard de facto du LLMOps</h3>
+    <p>
+      Avec des SDKs pour Python, TypeScript, Go et Java, une compatibilité OpenTelemetry, et une présence sur AWS Marketplace, LangSmith s'établit comme un <strong>standard de fait</strong> dans le LLMOps — analogue à ce que représentent Datadog ou Grafana pour le monitoring applicatif traditionnel.
+    </p>
+  </section>
+
+  <!-- AVANTAGES -->
+  <section id="avantages">
+    <div class="section-tag">06</div>
+    <h2>Avantages</h2>
+    <ul class="pro-list">
+      <li><span></span> <strong>Framework-agnostique</strong> : fonctionne avec n'importe quel LLM ou framework (OpenAI, Anthropic, LlamaIndex, LangGraph, etc.), sans dépendance forcée à LangChain.</li>
+      <li><span></span> <strong>Traçage non-bloquant</strong> : handler asynchrone qui n'impacte pas les performances de l'application ; si LangSmith tombe, l'agent continue de fonctionner.</li>
+      <li><span></span> <strong>Boucle évaluation-production</strong> : les traces de production alimentent directement les datasets d'évaluation, créant un cycle d'amélioration continue très efficace.</li>
+      <li><span></span> <strong>LangSmith Fleet</strong> : permet aux équipes non-techniques de créer et gérer des agents sans code, démocratisant l'IA agentique en entreprise.</li>
+      <li><span></span> <strong>Déploiement flexible</strong> : cloud managé, BYOC, ou auto-hébergé sur Kubernetes — adapté aux contraintes de souveraineté des données.</li>
+      <li><span></span> <strong>Intégration CI/CD</strong> : compatible avec pytest, GitHub Actions et Vitest pour des évaluations automatisées à chaque pull request.</li>
+      <li><span></span> <strong>Gouvernance robuste</strong> : ABAC, audit logs, contrôle d'accès granulaire — prêt pour les environnements réglementés et les grandes entreprises.</li>
+    </ul>
+  </section>
+
+  <!-- INCONVÉNIENTS -->
+  <section id="inconvenients">
+    <div class="section-tag">07</div>
+    <h2>Inconvénients</h2>
+    <ul class="con-list">
+      <li><span></span> <strong>Coût à l'échelle</strong> : la tarification au volume de traces peut devenir significative pour des applications traitant des millions de requêtes par jour.</li>
+      <li><span></span> <strong>Courbe d'apprentissage</strong> : la richesse des fonctionnalités (Fleet, Insights Agent, ABAC, expériences) peut être intimidante pour les équipes débutant avec le LLMOps.</li>
+      <li><span></span> <strong>Dépendance implicite à LangChain</strong> : bien que framework-agnostique, les fonctionnalités les plus avancées s'intègrent de façon optimale avec LangChain et LangGraph.</li>
+      <li><span></span> <strong>Auto-hébergement complexe</strong> : la version self-hosted nécessite une infrastructure Kubernetes robuste et des compétences DevOps avancées.</li>
+      <li><span></span> <strong>Concurrence open-source</strong> : des alternatives comme Langfuse ou Helicone offrent des options gratuites plus accessibles pour les startups et petites équipes.</li>
+    </ul>
+  </section>
+
+  <!-- LIMITES -->
+  <section id="limites">
+    <div class="section-tag">08</div>
+    <h2>Limites</h2>
+    <ul class="limit-list">
+      <li><span></span> <strong>Données aux États-Unis par défaut</strong> : le cloud LangSmith stocke les données dans GCP us-central-1, ce qui peut poser des problèmes RGPD sans recourir à l'auto-hébergement.</li>
+      <li><span></span> <strong>ML classique non couvert</strong> : LangSmith est optimisé pour les pipelines LLM ; pour du ML classique (classification, régression), des outils comme MLflow ou Arize AI restent plus adaptés.</li>
+      <li><span></span> <strong>LLM-as-judge imparfait</strong> : les évaluateurs automatiques peuvent produire des jugements incorrects. Un contrôle humain reste nécessaire pour calibrer la fiabilité.</li>
+      <li><span></span> <strong>Tier gratuit restreint</strong> : le plan gratuit est limité en volume de traces et en fonctionnalités, forçant rapidement le passage à un plan payant.</li>
+    </ul>
+  </section>
+
+  <!-- CONCLUSION -->
+  <section id="conclusion">
+    <div class="section-tag">09</div>
+    <h2>Conclusion</h2>
+    <p>
+      LangSmith s'impose en 2026 comme une plateforme de référence dans le domaine du LLMOps. En couvrant l'intégralité du cycle de vie d'une application IA — du développement au monitoring en production, en passant par l'évaluation et la gouvernance — elle répond aux défis concrets que rencontrent les équipes qui déploient des agents IA à grande échelle.
+    </p>
+    <p>
+      Les évolutions récentes, notamment le lancement de <strong>LangSmith Fleet</strong>, l'intégration NVIDIA et le renforcement des outils de gouvernance enterprise, témoignent d'une vision claire : faire de LangSmith la tour de contrôle universelle pour la gestion de flottes d'agents IA. Cette trajectoire positionne LangSmith non plus seulement comme un outil de développeur, mais comme une <strong>infrastructure stratégique</strong> pour les organisations qui misent sur l'IA générative.
+    </p>
+    <p>
+      Si des alternatives open-source comme Langfuse peuvent convenir aux projets de petite envergure, LangSmith reste le choix le plus complet et le plus mature pour les équipes soucieuses de fiabilité, d'observabilité fine et de conformité à grande échelle.
+    </p>
+    <div class="conclusion-tag">
+       À suivre : <strong>Interrupt 2026</strong> (13-14 mai, Las Vegas) — conférence LangChain dédiée aux agents IA, où de nouvelles fonctionnalités LangSmith devraient être annoncées.
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 — LangSmith Veille</p>
+    <p style="margin-top: 10px; opacity: 0.8;"></p>
+  </footer>
+
+</body>
+</html>

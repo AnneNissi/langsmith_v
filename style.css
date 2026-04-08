@@ -1,0 +1,297 @@
+/* ============================
+   VARIABLES & RESET
+   ============================ */
+:root {
+  --primary: #7da8df;
+  --primary-light: #2563eb;
+  --accent: #06b6d4;
+  --accent2: #7c3aed;
+  --accent3: #059669;
+  --danger: #dc2626;
+  --warning: #d97706;
+  --bg: #f0f4ff;
+  --surface: #ffffff;
+  --text: #1e293b;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --shadow: 0 8px 32px rgba(30, 58, 95, 0.12);
+  --shadow-hover: 0 20px 48px rgba(30, 58, 95, 0.22);
+  --radius: 16px;
+  --radius-sm: 8px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ============================
+   BASE
+   ============================ */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+/* ============================
+   HEADER
+   ============================ */
+header {
+  background: linear-gradient(135deg, #526fb2 0%, #1e3a5f 40%, #1d4ed8 75%, #0ea5e9 100%);
+  color: white;
+  text-align: center;
+  padding: 70px 20px 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+header::before {
+  content: '';
+  position: absolute;
+  top: -60px; left: -60px;
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, rgba(99,102,241,0.3) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+header::after {
+  content: '';
+  position: absolute;
+  bottom: -80px; right: -40px;
+  width: 350px; height: 350px;
+  background: radial-gradient(circle, rgba(6,182,212,0.25) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.header-badge {
+  display: inline-block;
+  background: rgba(6, 182, 212, 0.2);
+  border: 1px solid rgba(6, 182, 212, 0.5);
+  color: #67e8f9;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 6px 18px;
+  border-radius: 50px;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+header h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 56px;
+  font-weight: 800;
+  margin: 0 0 16px;
+  letter-spacing: -1px;
+  background: linear-gradient(90deg, #ffffff, #67e8f9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  position: relative;
+  z-index: 1;
+}
+
+header p {
+  font-size: 18px;
+  color: rgba(255,255,255,0.75);
+  max-width: 600px;
+  margin: 0 auto 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.header-meta {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+
+.header-meta span {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.9);
+  padding: 5px 16px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 500;
+  backdrop-filter: blur(4px);
+}
+
+/* ============================
+   NAV
+   ============================ */
+nav {
+  background: var(--primary);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.3);
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 12px 20px;
+  gap: 4px;
+}
+
+nav ul li a {
+  color: rgba(255,255,255,0.75);
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  padding: 7px 14px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  display: block;
+}
+
+nav ul li a:hover {
+  color: white;
+  background: rgba(6, 182, 212, 0.2);
+  color: #67e8f9;
+}
+
+/* ============================
+   SECTIONS
+   ============================ */
+section {
+  background: var(--surface);
+  margin: 36px auto;
+  padding: 40px 44px;
+  border-radius: var(--radius);
+  max-width: 900px;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  border: 1px solid var(--border);
+}
+
+section:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.section-tag {
+  position: absolute;
+  top: -14px;
+  left: 40px;
+  background: linear-gradient(135deg, var(--primary-light), var(--accent));
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  font-size: 11px;
+  letter-spacing: 2px;
+  padding: 4px 14px;
+  border-radius: 50px;
+}
+
+/* ============================
+   TITRES
+   ============================ */
+h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--primary);
+  border-bottom: 3px solid transparent;
+  border-image: linear-gradient(90deg, var(--primary-light), var(--accent)) 1;
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-family: 'Poppins', sans-serif;
+  color: var(--accent2);
+  font-size: 17px;
+  font-weight: 700;
+  margin: 24px 0 8px;
+}
+
+p {
+  color: var(--text);
+  margin-bottom: 14px;
+  font-size: 15.5px;
+}
+
+code {
+  background: #f1f5f9;
+  color: var(--accent2);
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: 'Fira Code', monospace;
+}
+
+/* ============================
+   HIGHLIGHT BOX
+   ============================ */
+.highlight-box {
+  background: linear-gradient(135deg, #eff6ff, #ecfeff);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 16px 20px;
+  margin-top: 20px;
+  font-size: 15px;
+  color: var(--primary);
+  line-height: 1.6;
+}
+
+.conclusion-tag {
+  background: linear-gradient(135deg, #faf5ff, #eff6ff);
+  border-left: 4px solid var(--accent2);
+  border-radius: var(--radius-sm);
+  padding: 16px 20px;
+  margin-top: 24px;
+  font-size: 15px;
+  color: var(--primary);
+}
+
+ 
+.feature-list,
+.tech-list,
+.pro-list,
+.con-list,
+.limit-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.feature-list li,
+.tech-list li,
+.pro-list li,
+.con-list li,
+.limit-list li {
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: #f8faff;
+}
+
+/* ============================
+   FOOTER
+   ============================ */
+footer {
+   background: linear-gradient(135deg, #526fb2 0%, #91aed4 40%, #1d4ed8 75%, #0ea5e9 100%);
+  color: white;
+  text-align: center;
+  padding: 36px 20px;
+  margin-top: 48px;
+  font-size: 14px;
+}
